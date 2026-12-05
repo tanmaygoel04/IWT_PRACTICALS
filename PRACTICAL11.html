@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Demo</title>
+
+  <!-- 1. EXTERNAL CSS (embedded via data URI) -->
+  <link rel="stylesheet" href="data:text/css,body{font-family:Arial,sans-serif;font-size:22px;line-height:1.6;background:%23f4f4f9;color:rgb(30,41,59);margin:0;}">
+
+  <!-- 2. INTERNAL CSS -->
+  <style>
+    /* ID Selector + HSL & RGBA Colors + vh/rem Units + Text Shadow */
+    #banner {
+      background: hsl(222, 47%, 15%);
+      color: white;
+      text-align: center;
+      padding: 5vh 1rem;
+      text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+    }
+
+    #banner h1 {
+      font-size: 3rem;
+      margin: 0 0 0.5rem 0;
+    }
+
+    /* Class Selector + % and px Units + Hex Color */
+    .card {
+      width: 85%;
+      max-width: 650px;
+      margin: 2rem auto;
+      padding: 1.5rem;
+      background: #ffffff;
+      border-radius: 8px;
+    }
+
+    /* Typography & Text Styling + em Unit + Named Color */
+    .label {
+      font-size: 1.1em;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: crimson;
+    }
+
+    /* Pseudo-class Selector */
+    a:hover {
+      color: #2563eb;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="banner">
+    <h1>CSS Basics</h1>
+    <!-- 3. INLINE CSS -->
+    <p style="font-style: italic; font-size: 1.3rem; color: #cbd5e1;">
+      Inline, Internal &amp; External CSS
+    </p>
+  </header>
+
+  <main class="card" style="border-left: 6px solid #2563eb;">
+    <p class="label">Typography &amp; Text Styling</p>
+    <p>
+      Uses <strong style="color: #d97706; text-decoration: underline;">inline CSS</strong>,
+      units (<code>px</code>, <code>rem</code>, <code>em</code>, <code>%</code>, <code>vh</code>),
+      and colors (named, hex, RGB, RGBA, HSL).
