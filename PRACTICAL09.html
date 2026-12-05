@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tanmay - Student Portal</title>
+<style>
+body{margin:0;font-family:Arial;background:#111827;color:white}
+header,footer{background:#1e3a8a;padding:20px;text-align:center}
+nav{background:#2563eb;padding:15px;text-align:center}
+nav a{color:white;margin:12px;text-decoration:none}
+main{padding:20px}
+section{background:#1f2937;padding:20px;margin:15px 0;border-radius:10px}
+button{background:#0284c7;color:white;padding:10px;border:0;border-radius:5px}
+input,select{padding:10px;margin:8px;border-radius:5px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Chitkara University</h1>
+<p>Student Portal</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#courses">Courses</a>
+<a href="#register">Registration</a>
+<a href="#feedback">Feedback</a>
+</nav>
+
+<main>
+<section id="home">
+<h2>Welcome, Tanmay!</h2>
+<p>Welcome to your Chitkara University Student Portal.</p>
+<button onclick="alert('Welcome Tanmay!')">Get Started</button>
+</section>
+
+<section id="courses">
+<h2>My Courses</h2>
+<p>B.Tech Computer Science</p>
+<p>Programming | Mathematics | Web Development</p>
+<button onclick="alert('Course details opened!')">View Courses</button>
+</section>
+
+<section id="register">
+<h2>Student Registration</h2>
+<form onsubmit="alert('Registration Successful, Tanmay!');return false;">
+<input type="text" value="Tanmay" placeholder="Student Name" required>
+<input type="email" placeholder="Email" required>
+<select required>
+<option value="">Select Course</option>
+<option>B.Tech CSE</option>
+<option>BCA</option>
+</select>
+<br><br>
+<button type="submit">Submit</button>
+</form>
+</section>
+
+<section id="feedback">
+<h2>Feedback</h2>
+<input type="text" placeholder="Enter your feedback">
+<button onclick="alert('Thank you, Tanmay!')">Send Feedback</button>
+</section>
+</main>
+
+<footer>
+<p>© 2026 Chitkara University | Student Portal</p>
+</footer>
+
+</body>
+</html>
