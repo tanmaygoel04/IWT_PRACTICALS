@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFest 2026 — Optimized Event Page</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, Arial, sans-serif;
+      background: #f1f5f9;
+      color: #0f172a;
+      line-height: 1.5;
+    }
+
+    /* Cross-browser Hero with backdrop-filter fallback */
+    .hero {
+      padding: 3rem 1.25rem;
+      text-align: center;
+      color: #ffffff;
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    }
+
+    .hero-box {
+      display: inline-block;
+      padding: 1.25rem 2rem;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.15);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+    }
+
+    .hero h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); margin-bottom: 0.4rem; }
+
+    .container {
+      width: 92%;
+      max-width: 1050px;
+      margin: 2rem auto;
+    }
+
+    /* Responsive Grid */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+      transition: transform 0.25s ease;
+    }
+
+    .card:hover { transform: translateY(-5px); }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+      background: #cbd5e1;
+    }
+
+    .card-body { padding: 1rem 1.2rem; }
+    .card-body h2 { font-size: 1.2rem; margin-bottom: 0.3rem; }
+    .card-body p { font-size: 0.92rem; color: #475569; }
+
+    /* Optimized Video Section */
+    .media-box {
+      background: #ffffff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+      text-align: center;
+    }
+
+    .media-box h2 { margin-bottom: 1rem; font-size: 1.4rem; }
+
+    video {
+      width: 100%;
+      max-width: 720px;
+      border-radius: 10px;
+      background: #0f172a;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-box">
+      <h1>Annual TechFest 2026</h1>
+      <p>Responsive &bull; Cross-Browser Compatible &bull; Performance Optimized</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Optimized Images: Real WebP + JPG fallback, explicit width/height, lazy loading -->
+    <section class="gallery">
+      <article class="card">
+        <picture>
+          <source srcset="https://picsum.photos/seed/techstage/800/450.webp" type="image/webp">
+          <img
+            src="https://picsum.photos/seed/techstage/800/450.jpg"
+            alt="TechFest Main Stage"
+            width="800"
+            height="450"
+            loading="lazy"
+            decoding="async"
+          >
+        </picture>
+        <div class="card-body">
+          <h2>Opening Keynote</h2>
+          <p>Industry speakers and live AI demonstrations on the main stage.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <picture>
+          <source srcset="https://picsum.photos/seed/hackathon/800/450.webp" type="image/webp">
+          <img
+            src="https://picsum.photos/seed/hackathon/800/450.jpg"
+            alt="24-Hour Coding Hackathon"
+            width="800"
+            height="450"
+            loading="lazy"
+            decoding="async"
+          >
+        </picture>
+        <div class="card-body">
+          <h2>24-Hour Hackathon</h2>
+          <p>Build and pitch real-world software prototypes with your team.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <picture>
+          <source srcset="https://picsum.photos/seed/robotics/800/450.webp" type="image/webp">
+          <img
+            src="https://picsum.photos/seed/robotics/800/450.jpg"
+            alt="Robotics Expo"
+            width="800"
+            height="450"
+            loading="lazy"
+            decoding="async"
+          >
+        </picture>
+        <div class="card-body">
+          <h2>Robotics Challenge</h2>
+          <p>Autonomous bots
