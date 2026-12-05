@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Admissions</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #f1f5f9; color: #0f172a; }
+
+    header {
+      background: #1d4ed8;
+      color: #ffffff;
+      padding: 15px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center; /* Fixed */
+    }
+
+    nav a {
+      color: #ffffff;
+      margin-left: 16px; /* Fixed: added semicolon */
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 30px;
+    }
+
+    .card {
+      background: #ffffff;
+      width: 280px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+      /* Fixed: removed margin-top: 80px */
+    }
+
+    .card h2 { margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>University Admissions</h1>
+    <nav>
+      <a href="#programs">Programs</a> <!-- Fixed -->
+      <a href="#apply">Apply</a>       <!-- Fixed -->
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="programs" class="card">
+      <h2>Programs</h2>
+      <p>BE in Computer Science &amp; Engineering.</p> <!-- Fixed -->
+    </section>
+
+    <section id="apply" class="card">
+      <h2>How to Apply</h2>
+      <p>Submit the online form before the deadline.</p>
+    </section> <!-- Fixed -->
+  </main>
+
+</body>
+</html>
