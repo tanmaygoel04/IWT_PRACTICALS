@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Food Menu - Flexbox</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 18px;
+      background-color: #f8fafc;
+      color: #1e293b;
+      padding: 2rem 1.25rem;
+    }
+
+    /* HEADER: Direction (column) & Alignment (center) */
+    .menu-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .menu-header h1 {
+      font-size: 2.2rem;
+      color: #0f172a;
+    }
+
+    .menu-header p {
+      color: #64748b;
+    }
+
+    /* FLEX CONTAINER: Row direction, Wrapping, Spacing (gap), Alignment */
+    .menu-grid {
+      display: flex;
+      flex-direction: row;       /* Horizontal layout */
+      flex-wrap: wrap;           /* Wraps cards onto new lines on smaller screens */
+      justify-content: center;   /* Centers cards horizontally */
+      align-items: stretch;      /* Makes all cards in a row the same height */
+      gap: 1.5rem;               /* Consistent spacing between cards */
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* FLEX ITEM: Sizing (flex-grow, flex-shrink, flex-basis) + Column direction */
+    .food-card {
+      flex: 1 1 280px;           /* Grow: 1, Shrink: 1, Base width: 280px */
+      max-width: 340px;
+      display: flex;
+      flex-direction: column;    /* Stacks content vertically inside the card */
+      justify-content: space-between;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    }
+
+    /* TOP ROW INSIDE CARD: Horizontal alignment & space-between */
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .card-top h2 {
+      font-size: 1.3rem;
+      color: #0f172a;
+    }
+
+    .tag {
+      font-size: 0.8rem;
+      font-weight: bold;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      background-color: #dcfce7;
+      color: #166534;
+    }
+
+    .tag.spicy {
+      background-color: #fee2e2;
+      color: #991b1b;
+    }
+
+    .desc {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: #475569;
+      margin-bottom: 1.25rem;
+    }
+
+    /* FOOTER ROW INSIDE CARD: Alignment & Spacing */
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 1rem;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .price {
+      font-size: 1.25rem;
+      font-weight: bold;
+      color: #0f172a;
+    }
+
+    .order-btn {
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 6px;
+      background-color: #ea580c;
+      color: #ffffff;
+      font-size: 0.95rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .order-btn:hover {
+      background-color: #c2410c;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="menu-header">
+    <h1>Campus Bistro Menu</h1>
+    <p>Freshly prepared meals &bull; Responsive Flexbox Layout</p>
+  </header>
+
+  <main class="menu-grid">
+
+    <article class="food-card">
+      <div>
+        <div class="card-top">
+          <h2>Paneer Tikka Wrap</h2>
+          <span class="tag">Veg</span>
+        </div>
+        <p class="desc">Chargrilled cottage cheese with mint chutney, onions, and bell peppers in a toasted wrap.</p>
+      </div>
+      <div class="card-footer">
+        <span class="price">₹180</span>
+        <button class="order-btn">Add</button>
+      </div>
+    </article>
+
+    <article class="food-card">
+      <div>
+        <div class="card-top">
+          <h2>Peri-Peri Fries</h2>
+          <span class="tag spicy">Spicy</span>
+        </div>
+        <p class="desc">Crispy golden potato fries tossed in tangy peri-peri seasoning, served with garlic dip.</p>
+      </div>
+      <div class="card-footer">
+        <span class="price">₹120</span>
+        <button class="order-btn">Add</button>
+      </div>
+    </article>
+
+    <article class="food-card">
+      <div>
+        <div class="card-top">
+          <h2>Margherita Pizza</h2>
+          <span class="tag">Veg</span>
+        </div>
+        <p class="desc">Hand-tossed thin crust topped with rich tomato sauce, mozzarella cheese, and fresh basil.</p>
+      </div>
+      <div class="card-footer">
+        <span class="price">₹260</span>
+        <button class="order-btn">Add</button>
+      </div>
+    </article>
+
+    <article class="food-card">
+      <div>
+        <div class="card-top">
+          <h2>Cold Coffee</h2>
+          <span class="tag">Chilled</span>
+        </div>
+        <p class="desc">Smooth blended espresso with chilled milk, light sugar, and a scoop of vanilla ice cream.</p>
+      </div>
+      <div class="card-footer">
+        <span class="price">₹140</span>
+        <button class="order-btn">Add</button>
+      </div>
+    </article>
+
+  </main>
+
+</body>
+</html>
