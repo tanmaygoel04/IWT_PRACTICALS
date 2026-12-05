@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Pulse — News Portal</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* Relative units (rem, %) & Mobile-first base */
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.5;
+      background: #f1f5f9;
+      color: #0f172a;
+    }
+
+    /* Viewport units (vh, vw) */
+    header {
+      min-height: 14vh;
+      padding: 2vh 4vw;
+      background: #0f172a;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    header h1 { font-size: clamp(1.5rem, 4vw, 2.5rem); }
+
+    nav { display: flex; gap: 1rem; font-size: 0.95em; }
+    nav a { color: #cbd5e1; text-decoration: none; }
+    nav a:hover { color: #fff; }
+
+    /* Container using % unit */
+    .container {
+      width: 92%;
+      max-width: 1200px;
+      margin: 1.5rem auto;
+    }
+
+    /* Mobile (Default): 1 column */
+    .news-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 1.25em;
+      border-top: 4px solid #2563eb;
+    }
+
+    .tag {
+      font-size: 0.75em;
+      font-weight: bold;
+      text-transform: uppercase;
+      color: #2563eb;
+    }
+
+    .card h2 { font-size: 1.25rem; margin: 0.4rem 0; }
+    .card p { font-size: 0.95rem; color: #475569; }
+
+    /* Tablet Breakpoint (min-width: 600px): 2 columns */
+    @media (min-width: 600px) {
+      header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Desktop Breakpoint (min-width: 992px): 3 columns */
+    @media (min-width: 992px) {
+      body { font-size: 1.05rem; }
+      .news-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Daily Pulse</h1>
+    <nav>
+      <a href="#">Top</a>
+      <a href="#">Tech</a>
+      <a href="#">Sports</a>
+      <a href="#">World</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="news-grid">
+      <article class="card">
+        <span class="tag">Tech</span>
+        <h2>AI Tools Reshape Software Engineering</h2>
+        <p>Developers adopt automated code review and testing workflows across enterprise teams.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">Sports</span>
+        <h2>National Badminton Championship Opens</h2>
+        <p>Top seeds advance to the quarterfinals after intense three-set matches on day one.</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">World</span>
+        <h2>Renewable Energy Hits Record Share</h2>
+        <p>Solar and wind installations outpace fossil fuel additions for the third straight year.</p>
+      </article>
+    </section>
+  </main>
+
+</body>
+</html>
