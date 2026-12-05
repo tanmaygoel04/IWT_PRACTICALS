@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration</title>
+<style>
+body {
+  font-family: Arial;
+  background: #111827;
+  color: white;
+  padding: 20px;
+}
+form {
+  background: #1f2937;
+  max-width: 450px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 12px;
+}
+h2 { text-align: center; color: #38bdf8; }
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px;
+  box-sizing: border-box;
+  border-radius: 5px;
+  border: none;
+}
+input[type=radio], input[type=checkbox] {
+  width: auto;
+}
+button {
+  padding: 10px 20px;
+  background: #0284c7;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<form>
+<h2>Student Registration</h2>
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Email</label>
+<input type="email" placeholder="Enter email" required>
+
+<label>Password</label>
+<input type="password" placeholder="Enter password" required>
+
+<label>Phone Number</label>
+<input type="tel" placeholder="Enter phone number">
+
+<label>Gender</label><br>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other
+
+<br><br>
+<label>Course</label>
+<select required>
+<option value="">Select Course</option>
+<option>B.Tech CSE</option>
+<option>BCA</option>
+<option>MBA</option>
+<option>BBA</option>
+</select>
+
+<label>Hobbies</label><br>
+<input type="checkbox"> Sports
+<input type="checkbox"> Music
+<input type="checkbox"> Reading
+
+<br><br>
+<label>Address</label>
+<textarea rows="4" placeholder="Enter your address"></textarea>
+
+<button type="submit">Register</button>
+<button type="reset">Reset</button>
+
+</form>
+
+</body>
+</html>
