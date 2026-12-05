@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Card Layout</title>
+  <style>
+    /* BOX-SIZING: border-box ensures padding and border are included
+       inside the element's total width and height */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f1f5f9; /* Solid background */
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    /* PRODUCT CARD: width, height, margin, padding, border, background */
+    .card {
+      display: inline-block;
+      vertical-align: top;
+      width: 320px;              /* Fixed width (stays 320px due to border-box) */
+      min-height: 360px;         /* Minimum height */
+      margin: 15px;              /* Outer spacing between cards */
+      padding: 24px;             /* Inner spacing around content */
+      border: 2px solid #cbd5e1; /* Border */
+      border-radius: 12px;
+      background-color: #ffffff;
+      text-align: left;
+    }
+
+    /* Highlighted Service Card using a Gradient Background */
+    .card.featured {
+      border-color: #2563eb;
+      background: linear-gradient(180deg, #eff6ff 0%, #ffffff 45%);
+    }
+
+    /* Header Banner inside the card */
+    .card-header {
+      height: 100px;             /* Fixed height */
+      margin-bottom: 18px;
+      padding: 16px;
+      border-radius: 8px;
+      background-color: #1e293b;
+      color: #ffffff;
+    }
+
+    .card.featured .card-header {
+      background-color: #2563eb;
+    }
+
+    .card h2 {
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+
+    .price {
+      font-size: 26px;
+      font-weight: bold;
+      color: #0f172a;
+      margin: 12px 0;
+    }
+
+    .desc {
+      font-size: 16px;
+      line-height: 1.5;
+      color: #475569;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;               /* Fits cleanly inside card padding */
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      background-color: #2563eb;
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: bold;
+      text-align: center;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background-color: #1d4ed8;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Card 1 -->
+  <div class="card">
+    <div class="card-header">
+      <h2>Starter Plan</h2>
+      <p>For individual projects</p>
+    </div>
+    <p class="price">₹499 / mo</p>
+    <p class="desc">Includes 10 GB cloud storage, basic analytics, and standard email support.</p>
+    <a href="#" class="btn">Choose Starter</a>
+  </div>
+
+  <!-- Card 2 (Featured) -->
+  <div class="card featured">
+    <div class="card-header">
+      <h2>Pro Plan</h2>
+      <p>Best for growing teams</p>
+    </div>
+    <p class="price">₹1,299 / mo</p>
+    <p class="desc">Includes 100 GB cloud storage, advanced analytics, and 24/7 priority support.</p>
+    <a href="#" class="btn">Choose Pro</a>
+  </div>
+
+</body>
+</html>
