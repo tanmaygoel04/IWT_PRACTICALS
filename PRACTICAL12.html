@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile - Tanmay</title>
+  <style>
+    /* 1. ELEMENT SELECTOR & INHERITANCE
+       font-family and color are inherited by all child elements */
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 20px;
+      color: #1e293b;
+      background-color: #f1f5f9;
+      margin: 0;
+      padding: 2rem;
+    }
+
+    /* 2. CLASS SELECTOR
+       border and padding are NOT inherited by child elements */
+    .profile-card {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 3px solid #2563eb;
+      border-radius: 10px;
+      padding: 1.5rem;
+    }
+
+    /* 3. GROUPING SELECTOR (Combined) */
+    h1, h2 {
+      margin-top: 0;
+      color: #0f172a;
+    }
+
+    /* 4. ID SELECTOR */
+    #student-name {
+      font-size: 2.2rem;
+      margin-bottom: 0.25rem;
+    }
+
+    /* 5. COMPOUND & DESCENDANT SELECTORS (Combined) */
+    .profile-card p.bio {
+      font-style: italic;
+      color: #475569;
+    }
+
+    /* 6. CHILD SELECTOR (Combined) */
+    .skills > li {
+      margin-bottom: 0.4rem;
+    }
+
+    /* 7. ATTRIBUTE SELECTORS */
+    li[data-level="advanced"] {
+      font-weight: bold;
+      color: #15803d;
+    }
+
+    a[target="_blank"] {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* 8. SPECIFICITY DEMO (All 3 target the same <p> element) */
+    p {
+      color: gray;                /* Specificity: 0-0-1 (Element) */
+    }
+    .status {
+      color: orange;              /* Specificity: 0-1-0 (Class overrides Element) */
+    }
+    #status-badge {
+      color: #0284c7;             /* Specificity: 1-0-0 (ID wins over Class & Element) */
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="profile-card">
+    <h1 id="student-name">Tanmay</h1>
+
+    <!-- Demonstrates Specificity: ID (#status-badge) overrides Class (.status) and Element (p) -->
+    <p id="status-badge" class="status">BE.CSE — Chitkara University</p>
+
+    <!-- Inherits font-family from body; styled by combined selector (.profile-card p.bio) -->
+    <p class="bio">Computer Science Engineering student passionate about programming and web development.</p>
+
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li data-level="advanced">HTML &amp; CSS (Advanced)</li>
+      <li data-level="intermediate">C Programming (Intermediate)</li>
+      <li data-level="advanced">Problem Solving (Advanced)</li>
+    </ul>
+
+    <!-- Styled by Attribute Selector -->
+    <a href="https://github.com/tanmaygoel04" target="_blank">View GitHub Profile &rarr;</a>
+  </section>
+
+</body>
+</html>
