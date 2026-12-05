@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Explorer — CSS Motion</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    /* KEYFRAMES */
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateX(-30px); }
+      to   { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-8px); }
+    }
+
+    @keyframes loadBar {
+      from { transform: scaleX(0); }
+      to   { transform: scaleX(1); }
+    }
+
+    /* Animated Header */
+    header {
+      margin-bottom: 1.5rem;
+      animation: slideIn 0.7s ease-out;
+    }
+
+    /* Bouncing Promo Tag (Interface Element) */
+    .tag {
+      display: inline-block;
+      margin-top: 0.6rem;
+      padding: 6px 14px;
+      background: #fef3c7;
+      color: #b45309;
+      font-weight: bold;
+      font-size: 0.85rem;
+      border-radius: 999px;
+      animation: bounce 1.8s ease-in-out infinite;
+    }
+
+    /* Cards Container */
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+      margin: 1.5rem auto;
+      max-width: 720px;
+    }
+
+    /* CARD: Transition + Lift & Tilt Transform */
+    .card {
+      width: 300px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      overflow: hidden;
+      text-align: left;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px) rotate(-1deg);
+      box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+    }
+
+    /* IMAGE: Transition + Zoom Transform */
+    .img-wrap { overflow: hidden; height: 150px; }
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+    .card:hover img {
+      transform: scale(1.12);
+    }
+
+    .info { padding: 1.1rem; }
+    .info h2 { font-size: 1.2rem; margin-bottom: 0.4rem; }
+    .info p { font-size: 0.9rem; color: #475569; margin-bottom: 1rem; }
+
+    /* BUTTON: Transition + Slide & Color Transform */
+    .btn {
+      padding: 0.55rem 1.1rem;
+      border: none;
+      border-radius: 6px;
+      background: #0f766e;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.25s ease, transform 0.2s ease;
+    }
+    .btn:hover  { background: #0d9488; transform: translateX(4px); }
+    .btn:active { transform: scale(0.95); }
+
+    /* Animated Progress Bar (Interface Element) */
+    .bar-track {
+      width: 240px;
+      height: 6px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      margin: 1.5rem auto 0;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      background: #0f766e;
+      transform-origin: left;
+      animation: loadBar 2.5s ease-in-out infinite alternate;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Weekend Trails</h1>
+    <span class="tag">New Season Open</span>
+  </header>
+
+  <main class="gallery">
+    <article class="card">
+      <div class="img-wrap">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 150'><rect fill='%23bae6fd' width='300' height='150'/><circle cx='240' cy='40' r='24' fill='%23facc15'/><polygon points='0,150 100,45 200,150' fill='%230f766e'/><polygon points='120,150 220,60 300,150' fill='%23115e59'/></svg>" alt="Triund Peak">
+      </div>
+      <div class="info">
+        <h2>Triund Ridge</h2>
+        <p>Scenic 9 km trail with panoramic views of the Dhauladhar range.</p>
+        <button class="btn">View Trail &rarr;</button>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="img-wrap">
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 150'><rect fill='%23fde68a' width='300' height='150'/><circle cx='70' cy='45' r='26' fill='%23f97316'/><polygon points='0,150 140,65 280,150' fill='%23b45309'/></svg>" alt="Valley Sunset">
+      </div>
+      <div class="info">
+        <h2>Kasol Valley</h2>
+        <p>Pine forest walks along the Parvati River with riverside camps.</p>
+        <button class="btn">View Trail &rarr;</button>
+      </div>
+    </article>
+  </main>
+
+  <div class="bar-track" title="Animated Progress Bar">
+    <div class="bar-fill"></div>
+  </div>
+
+</body>
+</html>
