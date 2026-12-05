@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration</title>
+<style>
+body{background:#111827;color:white;font-family:Arial}
+form{background:#1f2937;padding:20px;width:300px;margin:40px auto;border-radius:10px}
+input,select,textarea{width:100%;padding:8px;margin:7px 0;box-sizing:border-box}
+button{padding:8px;background:#0284c7;color:white;border:0}
+</style>
+</head>
+<body>
+<form>
+<h2>Student Registration</h2>
+
+Name:
+<input type="text" required minlength="3" maxlength="30" pattern="[A-Za-z ]+">
+
+Email:
+<input type="email" required>
+
+Password:
+<input type="password" required minlength="8" maxlength="20">
+
+Age:
+<input type="number" min="17" max="30" required>
+
+Phone:
+<input type="tel" pattern="[0-9]{10}" required>
+
+Gender:
+<input type="radio" name="g" required>Male
+<input type="radio" name="g">Female
+
+Course:
+<select required>
+<option value="">Select</option>
+<option>B.Tech CSE</option>
+<option>BCA</option>
+</select>
+
+Address:
+<textarea required minlength="10" maxlength="100"></textarea>
+
+<button type="submit">Register</button>
+<button type="reset">Reset</button>
+</form>
+</body>
+</html>
